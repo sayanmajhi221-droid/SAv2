@@ -1,0 +1,183 @@
+{
+  "project": "Srij Interiors — Brand Identity",
+  "brief": {
+    "client": "Srij Interiors",
+    "sector": "Residential interior design (apartments, villas, bungalows)",
+    "positioning": "Modern, bold, premium residential interiors — confident design, warm execution",
+    "mood": "Modern & bold, editorial, warm (not cold minimalism)",
+    "logo_lockup": "SRIJ (primary wordmark) + INTERIORS (secondary descriptor)",
+    "name_story": "Open — 'Srij' read both as Sanskrit 'to create' (Srijan) and as a proper name. Each variation leans a different way.",
+    "deliverable": "Production-ready JSON prompts for AI generation; final artwork must be vector-rebuilt (see workflow)"
+  },
+
+  "brand_system": {
+    "palette": {
+      "terracotta":   { "hex": "#B4553A", "rgb": "180,85,58",  "cmyk": "0,53,68,29", "role": "Primary brand colour, logo mark, CTAs" },
+      "burnt_clay":   { "hex": "#7A3322", "rgb": "122,51,34",  "cmyk": "0,58,72,52", "role": "Deep accent, hover states, premium print (foil base)" },
+      "cream":        { "hex": "#F4ECE1", "rgb": "244,236,225","cmyk": "0,3,8,4",    "role": "Primary background, paper stock" },
+      "sand":         { "hex": "#E3D3BF", "rgb": "227,211,191","cmyk": "0,7,16,11",  "role": "Secondary surfaces, cards, dividers" },
+      "ink":          { "hex": "#1F1B18", "rgb": "31,27,24",   "cmyk": "0,13,23,88", "role": "Bold contrast: wordmark on light, body text" }
+    },
+    "colour_ratio": "60% cream / 20% ink / 15% terracotta / 5% sand + burnt clay",
+    "typography": {
+      "logo_display_options": [
+        "Canela Deck / Canela Bold (Commercial Type) — high-contrast contemporary serif",
+        "GT Super Display (Grilli Type) — bold editorial serif with sharp wedges",
+        "PP Editorial New Ultralight/Regular (Pangram Pangram) — fashion-grade high contrast",
+        "Gloock (Google Fonts, free) — closest free high-contrast display serif"
+      ],
+      "logo_descriptor_options": [
+        "PP Neue Montreal Medium, tracked +400",
+        "Neue Haas Grotesk Display 55, tracked +400",
+        "Manrope SemiBold (free), tracked +400"
+      ],
+      "website_pairing_free": {
+        "headings": "Zodiak or Gambarino (Fontshare, free for commercial use)",
+        "body": "Satoshi or General Sans (Fontshare, free for commercial use)"
+      },
+      "banned_fonts": ["Playfair Display", "Montserrat", "Poppins", "Cinzel", "Great Vibes", "Lobster", "Times New Roman", "Arial", "any script/handwritten font"]
+    },
+    "design_rules": [
+      "One idea per logo — the custom letter detail IS the icon; no extra clip-art",
+      "Logo must read at 24px (favicon) and at 3m (site board)",
+      "Flat vector only: no gradients, shadows, bevels, 3D, glow in the master logo",
+      "Optical kerning, not metric — tighten SRIJ, open INTERIORS to +400 tracking",
+      "INTERIORS width aligns exactly to SRIJ width (justified lockup)",
+      "Clear space = height of the letter 'I' on all sides",
+      "Minimum size: wordmark 30mm print / 120px digital; icon 8mm / 24px"
+    ]
+  },
+
+  "generator_settings": {
+    "recommended_tools": {
+      "best_for_text_accuracy": "Ideogram 3.0 (Design style) or GPT-Image — spells 'SRIJ INTERIORS' correctly most often",
+      "best_for_vector_output": "Recraft V3 (Vector art / Logo style) — exports SVG directly",
+      "concept_exploration_only": "Midjourney v7 (text often wrong; use for idea, rebuild type manually)"
+    },
+    "default_params": {
+      "aspect_ratio": "1:1",
+      "midjourney_suffix": "--ar 1:1 --style raw --stylize 75 --v 7",
+      "ideogram": { "style": "Design", "magic_prompt": "OFF", "color_palette": ["#B4553A", "#F4ECE1", "#1F1B18"] },
+      "recraft": { "style": "vector_illustration / logo", "colors": ["#B4553A", "#F4ECE1", "#1F1B18"] }
+    },
+    "global_negative_prompt": "gradient, drop shadow, 3D, bevel, emboss, glow, metallic, photorealistic, mockup, clipart, house icon, roof icon, sofa clipart, lamp clipart, generic swoosh, script font, handwritten, Playfair, Montserrat, Poppins, Cinzel, misspelled text, extra letters, gibberish text, watermark, signature, busy background, multiple logos, collage, low contrast, blurry, jpeg artifacts"
+  },
+
+  "variations": [
+    {
+      "id": "A",
+      "name": "The Arch — 'Space'",
+      "perception": "Architectural & spatial. Srij doesn't decorate rooms, it shapes them. Reads as an architect-led studio.",
+      "concept": "The counter (inner space) of the letter R is cut into a tall arched doorway — the signature residential arch. The leg of the R becomes the door frame. A single thin terracotta floor-line runs under the whole wordmark, starting from the J's descender, grounding it like a floor plan.",
+      "name_reading": "Proper name — confident, architectural, timeless",
+      "prompt": {
+        "subject": "Premium logo wordmark for a residential interior design studio, the word 'SRIJ' in large uppercase with the word 'INTERIORS' below",
+        "typography": "Bold high-contrast contemporary serif in the style of Canela Bold or GT Super Display: razor-thin hairlines, heavy vertical stems, sharp wedge serifs, tight optical kerning. 'INTERIORS' in a refined geometric grotesk, small caps, very wide letter-spacing, width exactly matching 'SRIJ'",
+        "custom_detail": "The enclosed counter of the letter R is reshaped into a tall, elegant arched doorway (semicircular top, straight vertical sides) — negative space only, no outlines. The J descender extends horizontally into one ultra-thin terracotta line running under the full wordmark like a floor line",
+        "colors": "Wordmark in deep ink #1F1B18 on warm cream #F4ECE1 background; only the floor line in terracotta #B4553A",
+        "composition": "Centered, stacked lockup, generous negative space (logo occupies 55% of canvas width), perfectly balanced optical center slightly above geometric center",
+        "style": "Flat vector, Swiss-precise, editorial luxury, Pentagram / Base Design level craftsmanship, crisp edges, no effects",
+        "full_text_prompt": "A premium flat vector logo for 'SRIJ INTERIORS', a modern luxury residential interior design studio. Large uppercase wordmark 'SRIJ' set in a bold high-contrast contemporary serif like Canela Bold, thin hairlines and heavy stems, sharp wedge serifs, tight kerning. The inner counter of the letter R is shaped as a tall arched doorway in negative space. The descender of J extends into a single ultra-thin terracotta (#B4553A) horizontal line underlining the whole word like a floor. Below, the word 'INTERIORS' in small refined grotesk capitals with very wide letter-spacing, same width as SRIJ. Deep ink black (#1F1B18) on warm cream (#F4ECE1) background, centered, generous white space, flat, no gradients, no shadows, editorial, architectural, world-class branding agency quality."
+      },
+      "negative_prompt": "use global_negative_prompt + 'gothic arch, church window, keyhole, door clipart, outlined door, multiple arches'",
+      "lockups_to_generate": {
+        "primary_stacked": "SRIJ over INTERIORS, centered",
+        "horizontal": "SRIJ | thin vertical terracotta rule | INTERIORS on one line, for website header",
+        "icon": "Only the letter R with arched counter, ink on terracotta square, for favicon and Instagram profile",
+        "mono": "Full lockup in cream on terracotta, and in ink on cream (single colour)"
+      }
+    },
+
+    {
+      "id": "B",
+      "name": "The Ligature — 'Creation'",
+      "perception": "Fashion-forward & expressive. Srij = 'to create'. One continuous gesture, like a designer's hand sketching a room. Bold, Instagram-native, memorable.",
+      "concept": "Lowercase 'srij' in an ultra-high-contrast display serif. The tail of the s sweeps into the r as one continuous stroke (a single bespoke ligature). The dots of i and j are merged into ONE terracotta elongated dot that floats above both stems like a pendant light over a dining table — the warmth of the home.",
+      "name_reading": "Sanskrit 'to create' — the flowing stroke is the act of creation",
+      "prompt": {
+        "subject": "Premium ligature wordmark 'srij' in lowercase for a modern residential interiors brand, with small 'INTERIORS' beneath",
+        "typography": "Ultra high-contrast fashion display serif in the style of PP Editorial New / Ogg: hairline thin strokes against thick swelling curves, ball terminals removed, sharp cuts. The s flows into the r in one continuous calligraphic-geometric stroke (custom ligature, not script). 'INTERIORS' in a minimal grotesk, tiny, extremely wide tracking",
+        "custom_detail": "The tittles (dots) of 'i' and 'j' are replaced by a single shared horizontal pill shape in terracotta, floating above both stems like a pendant lamp — the only coloured element",
+        "colors": "Letters in ink #1F1B18 on cream #F4ECE1, single terracotta #B4553A pill; alternate: all cream letters on terracotta background",
+        "composition": "Centered, wordmark dominant, large scale, tight letter fit so the ligature feels intentional",
+        "style": "Flat vector, fashion-editorial, bold and confident, like a luxury magazine masthead, hand-crafted letterform quality",
+        "full_text_prompt": "A premium flat vector logo, lowercase wordmark 'srij' with the word 'INTERIORS' small underneath, for a modern bold residential interior design brand. Ultra high-contrast fashion display serif like PP Editorial New, hairline strokes and thick curves. The letter s flows into the letter r through one continuous elegant stroke, a custom ligature. The dots of the i and j are merged into a single horizontal rounded pill shape in terracotta (#B4553A), floating above both letters like a pendant lamp. Letters in deep ink (#1F1B18) on warm cream (#F4ECE1). 'INTERIORS' in minimal sans-serif capitals with extremely wide letter-spacing. Centered, flat, no gradients, no shadows, luxury fashion masthead quality, bespoke typography."
+      },
+      "negative_prompt": "use global_negative_prompt + 'cursive script, connected handwriting, swirl flourish, calligraphy brush, two separate dots, round dots'",
+      "lockups_to_generate": {
+        "primary": "srij + INTERIORS stacked",
+        "icon": "The 'ij' with shared terracotta pill, cream on ink square",
+        "pattern": "Repeating terracotta pills on cream as a brand pattern for packaging/tissue paper",
+        "mono": "All-ink and all-cream versions"
+      }
+    },
+
+    {
+      "id": "C",
+      "name": "The Seat — 'Home & Craft'",
+      "perception": "Crafted & material-honest. A monogram stamped like a clay tile — it feels like something made by hand for a home. Works as a seal on furniture, packaging and site boards.",
+      "concept": "Bold geometric monogram of S and J. The S's lower curve forms the seat and backrest of a lounge chair in profile; the J's stem forms the chair leg/armrest. Contained in a terracotta square with softened corners — a fired clay floor tile. Paired with a heavy, wide SRIJ wordmark.",
+      "name_reading": "Both — creation (craft) and a family name (a maker's seal)",
+      "prompt": {
+        "subject": "Geometric monogram 'SJ' inside a terracotta tile, with 'SRIJ INTERIORS' wordmark beside it",
+        "typography": "Monogram built from bold geometric strokes of uniform weight with one sharp cut. Wordmark 'SRIJ' in a wide, heavy modern serif with flat wedge serifs (GT Super Display Bold style); 'INTERIORS' in a wide-tracked grotesk",
+        "custom_detail": "S and J interlock so their combined negative space subtly reads as a mid-century lounge chair in side profile (backrest, seat, leg) — discovered on second look, not obvious clip-art. Tile corners have a very small radius like a real clay tile",
+        "colors": "Monogram in cream #F4ECE1 cut out of a terracotta #B4553A tile; wordmark in ink #1F1B18 on cream; secondary version on burnt clay #7A3322",
+        "composition": "Horizontal lockup: tile on left, SRIJ stacked over INTERIORS on right, tile height = total text height; also a stacked version with tile above",
+        "style": "Flat vector, bold, modernist, crafted, stamp-like, Scandinavian-meets-Indian-craft, agency-grade geometry",
+        "full_text_prompt": "A premium flat vector logo for 'SRIJ INTERIORS', modern bold residential interior design. On the left, a terracotta (#B4553A) square tile with slightly rounded corners containing a bold geometric monogram of the letters S and J in cream (#F4ECE1); the S and J interlock so their shape subtly suggests a mid-century lounge chair in side profile. On the right, the word 'SRIJ' in a wide heavy modern serif with flat wedge serifs, and below it 'INTERIORS' in small wide-spaced grotesk capitals, both in deep ink (#1F1B18). Warm cream background. Flat, crisp, balanced proportions, no gradients, no shadows, no clipart chair, modernist branding agency quality."
+      },
+      "negative_prompt": "use global_negative_prompt + 'literal chair drawing, armchair illustration, house outline, circle badge, ornate frame, vintage badge, distressed texture'",
+      "lockups_to_generate": {
+        "horizontal": "Tile + wordmark side by side (website header, letterhead)",
+        "stacked": "Tile above SRIJ / INTERIORS (signage, social)",
+        "icon": "Tile alone (favicon, app icon, Instagram DP, wax seal, furniture tag)",
+        "mono": "Tile outline version in ink for embossing / laser etching on wood"
+      }
+    }
+  ],
+
+  "brand_application_prompts": [
+    {
+      "asset": "Business card",
+      "prompt": "Photorealistic mockup of a premium business card for 'SRIJ INTERIORS' on 600gsm cream cotton paper, logo debossed and printed in terracotta (#B4553A) foil, reverse side solid terracotta with cream logo, placed on a travertine stone surface with soft natural window light, editorial product photography, shallow depth of field",
+      "params": "--ar 4:5 --style raw --v 7"
+    },
+    {
+      "asset": "Site board / office signage",
+      "prompt": "Photorealistic brushed brass and terracotta-painted metal signage for 'SRIJ INTERIORS' on a lime-plaster cream wall at the entrance of a modern design studio, letters raised 20mm with soft shadow, warm afternoon light, architectural photography",
+      "params": "--ar 3:2 --style raw --v 7"
+    },
+    {
+      "asset": "Instagram grid / social",
+      "prompt": "Instagram post template for a luxury residential interior design brand 'SRIJ INTERIORS': full-bleed photo of a modern living room with terracotta and cream tones, logo small top-left in cream, bold serif headline 'Homes, made yours.' bottom-left, thin cream rule, editorial magazine layout",
+      "params": "--ar 4:5 --style raw --v 7"
+    },
+    {
+      "asset": "Website hero (for next phase)",
+      "prompt": "Website hero section design for 'SRIJ INTERIORS' residential interior design studio, cream (#F4ECE1) background, oversized bold high-contrast serif headline 'Homes designed with intent', a tall arched-crop photo of a warm modern living room on the right, minimal top navigation with logo left, terracotta (#B4553A) pill button 'Book a consultation', generous whitespace, editorial luxury web design, Awwwards quality",
+      "params": "--ar 16:9 --style raw --v 7"
+    },
+    {
+      "asset": "Letterhead & envelope",
+      "prompt": "Flat-lay mockup of a stationery set for 'SRIJ INTERIORS': A4 letterhead on cream textured paper with small logo top-left, terracotta envelope with cream logo, compliment slip, a brass pen, linen fabric swatch and a terracotta tile sample, top-down soft daylight, premium brand identity presentation",
+      "params": "--ar 3:2 --style raw --v 7"
+    }
+  ],
+
+  "voice_and_tagline_options": [
+    "Homes, made yours.",
+    "Designed with intent.",
+    "Where homes are created.",
+    "Bold spaces. Warm homes."
+  ],
+
+  "production_workflow": [
+    "1. Run each variation's full_text_prompt in Ideogram 3.0 (Design, magic prompt OFF) — generate 8–12 options; also run in Recraft V3 for SVG drafts.",
+    "2. Shortlist 1 best output per variation; present A, B, C to the client on cream boards with the same mockup for fair comparison.",
+    "3. Rebuild the chosen logo in Illustrator/Figma using the licensed font (or Gloock/Fraunces free) — never ship AI raster as the final logo; AI letterforms have uneven stroke weights and wobbly curves.",
+    "4. Refine: optical kerning, align INTERIORS width to SRIJ, check stroke contrast consistency, test at 24px and in single colour.",
+    "5. Export: SVG, PDF, PNG (transparent, 512/1024/2048px), favicon .ico, social profile 1080x1080, in full colour / ink / cream / terracotta versions.",
+    "6. Then build the brand guidelines and move to website using the palette + Zodiak/Satoshi pairing above."
+  ]
+}
